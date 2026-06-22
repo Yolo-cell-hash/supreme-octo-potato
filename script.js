@@ -28,7 +28,7 @@ document.addEventListener('DOMContentLoaded', () => {
             question: "1. What do I call you most commonly?",
             options: ["Baby", "Cupcake", "Angel", "Babe"],
             answerIndex: 0,
-            image: "/Users/jaykeer/.gemini/antigravity-ide/brain/f46344dd-40d2-474c-b0ed-652055ba2cef/q1_success_1782139353517.png",
+            image: "assets/images/q1_success.png",
             message: "Aww, my cute little baby! ❤️",
             optionVideos: {
                 0: "assets/videos/gardengarden.mp4"
@@ -38,7 +38,7 @@ document.addEventListener('DOMContentLoaded', () => {
             question: "2. What is your goto line when I say something cheesy?",
             options: ["Awww", "Chal chal", "Ja chal", "Maar khayega"],
             answerIndex: 3,
-            image: "/Users/jaykeer/.gemini/antigravity-ide/brain/f46344dd-40d2-474c-b0ed-652055ba2cef/q2_success_1782139365493.png",
+            image: "assets/images/q2_success.png",
             message: "Haha, always threatening to beat me up! But I love your sass 👻",
             optionVideos: {
                 3: "assets/videos/marbnaiskta.mp4"
@@ -48,7 +48,7 @@ document.addEventListener('DOMContentLoaded', () => {
             question: "3. What is your goto thing to do when we meet?",
             options: ["Kiss me", "Bite me", "Hug me", "Beat me"],
             answerIndex: 1,
-            image: "/Users/jaykeer/.gemini/antigravity-ide/brain/f46344dd-40d2-474c-b0ed-652055ba2cef/q3_success_1782139444076.png",
+            image: "assets/images/q3_success.png",
             message: "My little vampire! You always leave a mark! 🧛‍♀️🥰",
             optionVideos: {
                 0: "assets/videos/you_what.mp4",
@@ -61,7 +61,7 @@ document.addEventListener('DOMContentLoaded', () => {
             question: "4. What is one thing you so desparately want me to do?",
             options: ["Pick you in my arms", "Take you on a dinner date", "Plan a date w you", "1 lakh -"],
             answerIndex: 3,
-            image: "/Users/jaykeer/.gemini/antigravity-ide/brain/f46344dd-40d2-474c-b0ed-652055ba2cef/q3_success_1782139444076.png",
+            image: "assets/images/q3_success.png",
             message: "Mere 9 Lakh se cut krlena! 😂❤️",
             optionVideos: {
                 0: "assets/videos/merigaltihai.mp4",
