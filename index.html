@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy 21st Birthday Khushboooooo 👻</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Outfit:wght@300;400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-animation" id="bg-container"></div>
+
+    <header class="hero" id="hero">
+        <div class="glass-card">
+            <h1 class="title">Happy 21st Birthday Khushboooooo 👻</h1>
+            <p class="subtitle">To the most amazing person in the world ❤️</p>
+            <div class="countdown-container">
+                <p>June 23rd</p>
+            </div>
+            <button id="exploreBtn" class="primary-btn">See Your Surprise</button>
+        </div>
+    </header>
+
+    <!-- Quiz Section -->
+    <section id="quiz-section" class="quiz-section hidden">
+        <div class="glass-card quiz-card">
+            <h2 id="question-text" class="question-title"></h2>
+            <div id="options-container" class="options-grid"></div>
+        </div>
+    </section>
+
+    <!-- Success Message Section -->
+    <section id="success-section" class="success-section hidden">
+        <div class="glass-card success-card">
+            <div class="success-image-container">
+                <img id="success-image" src="" alt="Success Image">
+            </div>
+            <p id="success-message" class="love-message"></p>
+            <button id="nextBtn" class="primary-btn mt-20">Continue ❤️</button>
+        </div>
+    </section>
+
+    <section id="gallery" class="gallery-section hidden">
+        <h2 class="section-title">Our Memories</h2>
+
+        <!-- Hinge-style Card Stack -->
+        <div class="card-stack-container">
+            <div class="card-stack" id="card-stack">
+                <!-- Cards are injected by JS -->
+            </div>
+            <p class="swipe-hint">Swipe or drag to explore ❤️</p>
+        </div>
+
+        <div class="message-container">
+            <h3 id="score-display" style="font-family: 'Dancing Script', cursive; font-size: 2.5rem; color: var(--primary); margin-bottom: 20px;">You scored <span id="final-score">0</span> out of 5!</h3>
+            <p class="love-message">
+                Happy 21st! I'm so incredibly lucky to have you in my life. Here's to making many more beautiful
+                memories together. I hope you have the most wonderful birthday tomorrow!
+            </p>
+        </div>
+
+        <!-- 21 Reasons I Love You -->
+        <div class="reasons-section">
+            <h2 class="section-title">21 Reasons I Love You</h2>
+            <p class="reasons-hint">Tap each heart to reveal 💕</p>
+            <div class="reasons-grid" id="reasons-grid">
+                <!-- Reason cards injected by JS -->
+            </div>
+        </div>
+
+        <!-- Typewriter Love Letter -->
+        <div class="letter-section" id="letter-section">
+            <div class="letter-paper">
+                <h2 class="letter-heading">My Dearest Khushboo,</h2>
+                <div class="letter-body" id="letter-body"></div>
+                <p class="letter-sign" id="letter-sign"></p>
+            </div>
+            <p class="letter-skip-hint hidden" id="letter-skip-hint">tap the letter to reveal it all ✨</p>
+        </div>
+    </section>
+
+    <!-- Video Modal for Wrong Answer -->
+    <div id="video-modal" class="video-modal hidden">
+        <video id="wrong-answer-video" src="assets/videos/whatareyoutalkingabout.mp4" playsinline></video>
+        <button id="close-video-btn" class="close-btn">&times;</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
